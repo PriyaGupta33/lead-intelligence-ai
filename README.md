@@ -136,6 +136,12 @@ python app.py
 streamlit run dashboard.py
 ```
 
+### Streamlit Community Cloud Deployment
+
+1. Main file path: `dashboard.py`
+2. `requirements.txt` pins the exact ML dependency versions (`scikit-learn==1.8.0`, `numpy==2.3.5`, `scipy==1.16.3`, `joblib==1.5.3`, `pandas==2.3.3`) matching the serialized `.joblib` models.
+3. Because Streamlit Community Cloud ignores `runtime.txt` and `.python-version`, select **Python 3.13** in **Advanced settings → Python version** when deploying (if an existing app is already running on Python 3.14, delete and redeploy it with Python 3.13 selected).
+
 ---
 
 ## 6. API Examples
