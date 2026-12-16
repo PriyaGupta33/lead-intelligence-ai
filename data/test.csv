@@ -1,0 +1,401 @@
+enquiry_id,course,source,location,response_time_hours,follow_ups,enquiry_age_days,student_interest_level,counselling_attended,demo_class_attended,fee_discussion_status,outcome
+ENQ-0405,Foundation (Class 9-10),Referral,Mumbai,2.6,6,45,Medium,No,Yes,Completed,Joined
+ENQ-0116,GATE CS,Education Fair,Kota,18.4,1,30,Medium,Yes,Yes,Requested Scholarship,Joined
+ENQ-1882,UPSC CSE,Walk-in,Kota,0.4,3,24,Low,No,No,Not Started,Not Joined
+ENQ-0708,GATE CS,Website,Mumbai,2.5,0,43,Medium,Yes,No,In Progress,Not Joined
+ENQ-1422,UPSC CSE,Google Ads,Mumbai,2.9,2,20,Low,No,No,Completed,Not Joined
+ENQ-1669,JEE Advanced,Google Ads,Pune,3.4,4,29,Medium,Yes,No,In Progress,Not Joined
+ENQ-1262,NEET UG,Referral,Bengaluru,10.9,3,9,High,No,Yes,Requested Scholarship,Not Joined
+ENQ-1674,JEE Advanced,Google Ads,Bengaluru,13.3,4,45,Medium,No,Yes,Completed,Not Joined
+ENQ-0761,CAT MBA,Instagram,Bengaluru,7.2,1,43,Low,No,No,Not Started,Not Joined
+ENQ-0693,JEE Advanced,Walk-in,Pune,10.6,7,19,High,Yes,No,In Progress,Joined
+ENQ-0758,Foundation (Class 9-10),Referral,Patna,3.2,5,22,High,Yes,Yes,In Progress,Joined
+ENQ-0648,UPSC CSE,Referral,Kota,,3,25,Low,No,No,Not Started,Not Joined
+ENQ-1820,UPSC CSE,Walk-in,Mumbai,6.3,3,37,Medium,Yes,No,Completed,Not Joined
+ENQ-1435,JEE Advanced,Website,Jaipur,2.2,3,24,Low,Yes,Yes,Completed,Joined
+ENQ-1775,UPSC CSE,Referral,Kota,1.0,3,28,High,Yes,Yes,Requested Scholarship,Joined
+ENQ-1898,NEET UG,Google Ads,Lucknow,6.2,4,6,Low,No,No,In Progress,Not Joined
+ENQ-1675,GATE CS,Referral,Bengaluru,2.0,0,11,Medium,No,No,Not Started,Not Joined
+ENQ-1985,UPSC CSE,Google Ads,Pune,9.7,0,11,High,No,No,In Progress,Not Joined
+ENQ-0065,UPSC CSE,Google Ads,Delhi NCR,17.5,2,29,Medium,No,Yes,In Progress,Not Joined
+ENQ-0204,JEE Advanced,Website,Bengaluru,0.9,1,3,Low,Yes,No,In Progress,Joined
+ENQ-1111,JEE Advanced,Google Ads,Delhi NCR,10.9,4,45,High,Yes,No,In Progress,Not Joined
+ENQ-0019,GATE CS,Instagram,Delhi NCR,2.3,2,15,Medium,No,Yes,In Progress,Joined
+ENQ-0303,UPSC CSE,Instagram,Patna,0.6,1,25,Medium,No,No,Not Started,Not Joined
+ENQ-1333,UPSC CSE,Website,Kota,1.7,1,33,Medium,Yes,Yes,In Progress,Joined
+ENQ-0549,CAT MBA,Google Ads,Pune,3.1,4,29,High,Yes,No,In Progress,Not Joined
+ENQ-1317,UPSC CSE,Referral,Delhi NCR,1.4,7,23,High,Yes,Yes,Completed,Joined
+ENQ-0237,NEET UG,Website,Mumbai,9.2,5,14,Medium,No,No,Completed,Not Joined
+ENQ-1764,JEE Advanced,Website,Patna,3.5,1,1,Medium,No,No,Not Started,Joined
+ENQ-1480,NEET UG,Instagram,Patna,7.4,2,22,High,Yes,Yes,Requested Scholarship,Joined
+ENQ-1268,Foundation (Class 9-10),Referral,Lucknow,7.1,2,36,High,Yes,No,In Progress,Joined
+ENQ-0983,CAT MBA,Website,Kota,1.2,4,32,Medium,Yes,Yes,Requested Scholarship,Joined
+ENQ-1531,NEET UG,Website,Kota,4.8,1,7,Low,No,No,Not Started,Not Joined
+ENQ-0184,NEET UG,Website,Mumbai,3.2,1,18,Medium,No,No,Not Started,Not Joined
+ENQ-1708,NEET UG,Referral,Lucknow,2.0,3,11,Medium,Yes,Yes,Completed,Joined
+ENQ-0635,JEE Advanced,Instagram,,2.5,3,25,Medium,Yes,No,In Progress,Not Joined
+ENQ-0808,JEE Advanced,Referral,Bengaluru,,4,18,High,Yes,Yes,Requested Scholarship,Joined
+ENQ-1286,Foundation (Class 9-10),Instagram,Delhi NCR,7.6,6,23,High,No,No,Not Started,Not Joined
+ENQ-1680,UPSC CSE,Website,Mumbai,7.4,5,23,High,No,No,Not Started,Not Joined
+ENQ-1041,JEE Advanced,Google Ads,Kota,5.5,7,42,Medium,Yes,No,Requested Scholarship,Joined
+ENQ-0292,JEE Advanced,Referral,Delhi NCR,1.6,0,3,High,No,Yes,Not Started,Not Joined
+ENQ-0917,JEE Advanced,Website,Jaipur,6.5,7,15,Medium,Yes,No,In Progress,Not Joined
+ENQ-0930,CAT MBA,Referral,Kota,1.1,2,8,High,Yes,Yes,Completed,Joined
+ENQ-1730,NEET UG,Referral,Kota,11.9,2,19,Medium,No,No,Not Started,Not Joined
+ENQ-1470,JEE Advanced,Education Fair,Delhi NCR,18.1,1,20,Medium,No,Yes,In Progress,Not Joined
+ENQ-1759,Foundation (Class 9-10),Education Fair,Kota,1.9,3,28,Low,No,No,Not Started,Not Joined
+ENQ-0878,NEET UG,Google Ads,Pune,6.2,4,22,Medium,Yes,No,In Progress,Not Joined
+ENQ-0167,GATE CS,Walk-in,Delhi NCR,2.0,5,24,High,Yes,Yes,Requested Scholarship,Joined
+ENQ-0786,NEET UG,Referral,Lucknow,1.2,3,1,Medium,Yes,No,Completed,Joined
+ENQ-0223,CAT MBA,Google Ads,Kota,,2,33,Medium,Yes,No,Not Started,Not Joined
+ENQ-0746,UPSC CSE,Referral,Delhi NCR,3.3,4,23,Low,Yes,No,Not Started,Not Joined
+ENQ-1130,Foundation (Class 9-10),Education Fair,Patna,17.3,2,40,Low,No,Yes,Requested Scholarship,Not Joined
+ENQ-0354,UPSC CSE,Instagram,,5.3,3,32,Medium,No,Yes,Not Started,Not Joined
+ENQ-0135,UPSC CSE,Instagram,Bengaluru,5.8,2,5,Low,No,No,Not Started,Not Joined
+ENQ-1947,JEE Advanced,Website,Delhi NCR,8.9,2,26,High,No,Yes,In Progress,Joined
+ENQ-0938,JEE Advanced,Website,Pune,1.3,5,27,Medium,Yes,Yes,Requested Scholarship,Not Joined
+ENQ-0332,JEE Advanced,Google Ads,Patna,12.1,5,22,High,Yes,Yes,Not Started,Joined
+ENQ-0342,Foundation (Class 9-10),Website,Delhi NCR,3.6,5,12,High,Yes,Yes,In Progress,Joined
+ENQ-1551,JEE Advanced,Walk-in,Kota,1.9,3,2,High,Yes,No,In Progress,Joined
+ENQ-0351,UPSC CSE,Website,Delhi NCR,3.7,4,1,High,No,No,Not Started,Joined
+ENQ-1810,JEE Advanced,Referral,Jaipur,16.4,3,22,Low,Yes,No,Requested Scholarship,Joined
+ENQ-0729,NEET UG,Google Ads,Bengaluru,7.0,5,29,High,No,Yes,Not Started,Not Joined
+ENQ-0806,JEE Advanced,Website,Pune,2.8,8,14,High,No,Yes,Completed,Joined
+ENQ-1244,JEE Advanced,Google Ads,Kota,3.2,2,22,High,No,Yes,Completed,Not Joined
+ENQ-0830,NEET UG,Referral,Lucknow,3.2,4,36,High,Yes,Yes,Completed,Not Joined
+ENQ-1445,JEE Advanced,Walk-in,Patna,8.2,2,28,Low,No,No,Not Started,Not Joined
+ENQ-0556,JEE Advanced,Referral,Jaipur,1.9,5,39,Medium,Yes,No,Not Started,Joined
+ENQ-1786,GATE CS,Education Fair,Jaipur,3.3,2,12,High,No,Yes,In Progress,Not Joined
+ENQ-0994,JEE Advanced,Instagram,Kota,4.6,3,8,Medium,No,No,In Progress,Not Joined
+ENQ-1016,JEE Advanced,Referral,Kota,3.9,4,38,High,Yes,Yes,In Progress,Joined
+ENQ-1305,GATE CS,Referral,Delhi NCR,4.3,8,34,Medium,No,No,In Progress,Not Joined
+ENQ-1191,NEET UG,Website,Bengaluru,0.9,3,11,Medium,Yes,No,In Progress,Joined
+ENQ-0039,JEE Advanced,Instagram,Mumbai,,4,41,Low,No,No,In Progress,Not Joined
+ENQ-0011,NEET UG,Website,Kota,8.3,8,17,High,Yes,No,In Progress,Joined
+ENQ-0852,JEE Advanced,Google Ads,Jaipur,1.4,5,32,Medium,Yes,Yes,In Progress,Joined
+ENQ-0423,JEE Advanced,Referral,Bengaluru,,3,29,High,Yes,Yes,In Progress,Joined
+ENQ-0066,UPSC CSE,Education Fair,Jaipur,5.3,3,24,High,Yes,Yes,Completed,Joined
+ENQ-1895,NEET UG,Education Fair,Delhi NCR,3.8,1,41,Medium,Yes,No,,Not Joined
+ENQ-0756,JEE Advanced,Referral,Bengaluru,7.4,4,44,Low,Yes,No,Completed,Not Joined
+ENQ-1406,NEET UG,Referral,Pune,1.4,2,43,Low,No,No,Not Started,Not Joined
+ENQ-1004,JEE Advanced,Referral,Delhi NCR,4.1,2,44,Medium,Yes,No,In Progress,Not Joined
+ENQ-1522,UPSC CSE,Walk-in,Kota,3.6,3,43,Medium,No,No,In Progress,Joined
+ENQ-0646,GATE CS,Walk-in,Patna,1.6,2,38,Low,No,No,Not Started,Not Joined
+ENQ-0435,JEE Advanced,Referral,Bengaluru,0.8,6,8,High,Yes,Yes,In Progress,Joined
+ENQ-1608,NEET UG,Website,Bengaluru,1.1,5,29,Low,No,No,Not Started,Not Joined
+ENQ-0767,JEE Advanced,Google Ads,Pune,1.0,0,30,High,Yes,Yes,In Progress,Joined
+ENQ-0417,JEE Advanced,Website,Bengaluru,1.9,2,45,Medium,No,No,Not Started,Joined
+ENQ-1950,Foundation (Class 9-10),Google Ads,Pune,32.0,6,31,High,Yes,No,In Progress,Joined
+ENQ-1982,NEET UG,Google Ads,Bengaluru,7.7,4,23,High,No,No,In Progress,Not Joined
+ENQ-1904,JEE Advanced,Instagram,Jaipur,4.6,2,41,Medium,No,Yes,Completed,Not Joined
+ENQ-0377,Foundation (Class 9-10),Walk-in,Pune,3.8,4,38,Medium,No,No,Not Started,Joined
+ENQ-0628,JEE Advanced,Google Ads,Kota,5.4,5,23,Medium,No,Yes,Requested Scholarship,Not Joined
+ENQ-0742,JEE Advanced,Walk-in,Kota,20.5,3,30,Medium,No,No,Not Started,Not Joined
+ENQ-1230,JEE Advanced,Instagram,Kota,,5,37,High,Yes,Yes,Completed,Joined
+ENQ-0426,GATE CS,Referral,Mumbai,2.4,5,36,Low,Yes,Yes,Completed,Not Joined
+ENQ-0313,JEE Advanced,Google Ads,Kota,1.8,6,36,High,Yes,Yes,In Progress,Joined
+ENQ-0940,JEE Advanced,Website,Delhi NCR,0.6,0,4,Medium,No,Yes,Not Started,Not Joined
+ENQ-0650,JEE Advanced,Walk-in,Mumbai,3.5,2,9,Medium,No,No,Not Started,Not Joined
+ENQ-1742,JEE Advanced,Website,Pune,0.9,5,37,Medium,Yes,Yes,In Progress,Not Joined
+ENQ-0507,NEET UG,Education Fair,Mumbai,15.3,3,3,High,No,Yes,In Progress,Not Joined
+ENQ-0304,UPSC CSE,Instagram,Kota,2.9,1,10,Low,Yes,No,,Not Joined
+ENQ-0350,JEE Advanced,Website,Lucknow,1.7,2,1,Medium,No,No,Not Started,Joined
+ENQ-1439,Foundation (Class 9-10),Website,Patna,4.4,3,33,Low,No,No,Completed,Not Joined
+ENQ-1270,UPSC CSE,Website,Mumbai,3.0,2,14,Medium,Yes,No,In Progress,Not Joined
+ENQ-0333,CAT MBA,Walk-in,Delhi NCR,4.0,5,29,Medium,No,Yes,Requested Scholarship,Joined
+ENQ-0649,CAT MBA,Instagram,Kota,,3,39,High,Yes,Yes,Requested Scholarship,Not Joined
+ENQ-1421,CAT MBA,Walk-in,Mumbai,0.8,4,35,,Yes,No,Not Started,Not Joined
+ENQ-0953,NEET UG,Website,Kota,3.2,1,22,Low,No,No,,Not Joined
+ENQ-1234,CAT MBA,Website,Mumbai,2.6,1,16,Medium,No,No,Not Started,Not Joined
+ENQ-0499,NEET UG,Referral,Lucknow,,5,9,Medium,Yes,Yes,Requested Scholarship,Joined
+ENQ-1055,NEET UG,Instagram,Jaipur,27.2,3,13,Low,No,Yes,Completed,Not Joined
+ENQ-0271,JEE Advanced,Instagram,Patna,6.0,5,44,Medium,Yes,No,Not Started,Not Joined
+ENQ-0270,JEE Advanced,Walk-in,Jaipur,1.1,1,40,Low,No,No,Not Started,Not Joined
+ENQ-0964,JEE Advanced,Instagram,Kota,6.3,2,43,Medium,Yes,Yes,Not Started,Not Joined
+ENQ-0216,CAT MBA,Website,Delhi NCR,1.1,1,42,Low,No,No,Requested Scholarship,Not Joined
+ENQ-1285,Foundation (Class 9-10),Website,Delhi NCR,1.4,5,31,,Yes,Yes,Completed,Joined
+ENQ-1123,GATE CS,Google Ads,Mumbai,4.8,3,12,,Yes,Yes,In Progress,Joined
+ENQ-0618,NEET UG,Walk-in,Bengaluru,8.0,4,25,High,Yes,Yes,In Progress,Joined
+ENQ-1365,NEET UG,Google Ads,Lucknow,2.3,4,1,Low,No,No,In Progress,Not Joined
+ENQ-1768,JEE Advanced,Google Ads,Bengaluru,4.0,0,30,Medium,Yes,No,Completed,Not Joined
+ENQ-1672,UPSC CSE,Instagram,Lucknow,4.4,1,12,Low,No,No,Not Started,Not Joined
+ENQ-1337,JEE Advanced,Instagram,Pune,1.2,4,27,Medium,Yes,Yes,Completed,Joined
+ENQ-1141,NEET UG,Google Ads,Pune,0.8,5,36,Medium,Yes,Yes,Completed,Joined
+ENQ-0963,JEE Advanced,Website,Mumbai,2.8,5,21,Medium,Yes,Yes,In Progress,Joined
+ENQ-0306,NEET UG,Google Ads,Delhi NCR,12.8,7,43,Low,Yes,No,In Progress,Not Joined
+ENQ-1121,CAT MBA,Website,Pune,4.5,5,4,Medium,Yes,Yes,Completed,Joined
+ENQ-1893,UPSC CSE,Instagram,Bengaluru,6.0,1,17,Low,No,No,Requested Scholarship,Not Joined
+ENQ-1702,Foundation (Class 9-10),Website,Delhi NCR,3.8,3,17,Medium,No,No,Not Started,Not Joined
+ENQ-1240,JEE Advanced,Google Ads,Bengaluru,5.3,6,35,High,Yes,Yes,Requested Scholarship,Joined
+ENQ-0641,CAT MBA,Referral,Kota,9.7,1,6,Low,No,No,In Progress,Not Joined
+ENQ-1219,CAT MBA,Google Ads,Kota,19.0,7,24,Medium,Yes,No,Not Started,Not Joined
+ENQ-1690,NEET UG,Google Ads,Lucknow,12.3,4,35,Medium,No,No,Not Started,Not Joined
+ENQ-0624,NEET UG,Education Fair,Lucknow,19.9,2,38,Medium,No,No,Not Started,Not Joined
+ENQ-1372,Foundation (Class 9-10),Website,Patna,13.9,1,8,High,No,No,Not Started,Not Joined
+ENQ-1823,UPSC CSE,Instagram,Pune,19.9,1,12,Low,No,No,Not Started,Not Joined
+ENQ-1835,JEE Advanced,Google Ads,Bengaluru,6.4,4,40,Medium,Yes,No,In Progress,Not Joined
+ENQ-1398,Foundation (Class 9-10),Website,Kota,24.9,4,17,Medium,Yes,No,In Progress,Not Joined
+ENQ-0298,GATE CS,Website,Bengaluru,16.0,6,27,Medium,No,Yes,In Progress,Joined
+ENQ-1983,GATE CS,Instagram,Jaipur,16.5,5,6,High,Yes,Yes,Completed,Joined
+ENQ-0656,NEET UG,Education Fair,Lucknow,7.3,3,10,Medium,Yes,No,In Progress,Not Joined
+ENQ-0667,GATE CS,Walk-in,Jaipur,3.4,0,37,High,Yes,Yes,Completed,Joined
+ENQ-1026,NEET UG,Website,Bengaluru,4.0,5,42,Medium,No,No,In Progress,Joined
+ENQ-0274,UPSC CSE,Walk-in,Lucknow,27.3,1,10,Low,No,No,Not Started,Not Joined
+ENQ-0464,NEET UG,Instagram,Patna,,2,11,Low,No,Yes,Completed,Not Joined
+ENQ-1581,Foundation (Class 9-10),Referral,Pune,3.3,4,42,Medium,No,Yes,In Progress,Joined
+ENQ-1849,NEET UG,Website,Delhi NCR,38.1,2,41,Low,No,No,Requested Scholarship,Not Joined
+ENQ-1864,UPSC CSE,Google Ads,Jaipur,18.1,3,19,Medium,No,No,Completed,Not Joined
+ENQ-0747,NEET UG,Website,Mumbai,3.4,3,35,Medium,Yes,Yes,In Progress,Joined
+ENQ-1461,CAT MBA,Google Ads,Pune,0.9,7,27,Medium,No,No,Not Started,Not Joined
+ENQ-1806,CAT MBA,Website,Pune,8.4,0,30,Medium,No,No,Not Started,Not Joined
+ENQ-0367,CAT MBA,Google Ads,Mumbai,4.7,4,12,Medium,Yes,Yes,Completed,Joined
+ENQ-1751,CAT MBA,Website,Delhi NCR,2.3,3,43,High,No,No,Not Started,Not Joined
+ENQ-1641,CAT MBA,Google Ads,Mumbai,2.8,3,37,Low,No,No,,Not Joined
+ENQ-1840,CAT MBA,Google Ads,Delhi NCR,2.2,2,25,Medium,No,No,Completed,Joined
+ENQ-0055,CAT MBA,Google Ads,Jaipur,,2,29,Low,No,No,In Progress,Not Joined
+ENQ-0610,NEET UG,Google Ads,Patna,4.8,1,1,Low,No,No,In Progress,Not Joined
+ENQ-0936,JEE Advanced,Instagram,Delhi NCR,6.4,3,35,Medium,No,No,In Progress,Joined
+ENQ-0008,GATE CS,Website,Delhi NCR,8.8,6,23,High,No,Yes,Requested Scholarship,Joined
+ENQ-1311,NEET UG,Education Fair,,1.8,3,32,Medium,No,Yes,In Progress,Joined
+ENQ-0337,JEE Advanced,Walk-in,Delhi NCR,4.1,2,2,Medium,No,No,Not Started,Not Joined
+ENQ-0163,JEE Advanced,Google Ads,Lucknow,,2,20,Medium,No,Yes,Not Started,Not Joined
+ENQ-1392,GATE CS,Referral,Mumbai,12.3,4,45,Low,No,Yes,In Progress,Not Joined
+ENQ-0452,Foundation (Class 9-10),Referral,Patna,1.3,2,11,Medium,Yes,Yes,Requested Scholarship,Joined
+ENQ-1133,JEE Advanced,Website,Kota,16.2,0,38,Low,No,No,Not Started,Not Joined
+ENQ-1620,JEE Advanced,Education Fair,Delhi NCR,43.3,2,3,High,No,No,Not Started,Not Joined
+ENQ-1716,CAT MBA,Walk-in,Delhi NCR,1.8,3,44,Low,Yes,No,In Progress,Not Joined
+ENQ-0783,NEET UG,Instagram,Lucknow,12.4,6,41,Medium,No,No,Requested Scholarship,Not Joined
+ENQ-0484,NEET UG,Google Ads,Kota,9.9,3,45,High,No,Yes,Not Started,Not Joined
+ENQ-1834,JEE Advanced,Instagram,Pune,10.5,4,42,Medium,Yes,No,In Progress,Not Joined
+ENQ-0702,NEET UG,Instagram,Mumbai,1.6,2,7,Medium,No,Yes,In Progress,Joined
+ENQ-1064,UPSC CSE,Walk-in,Delhi NCR,1.6,3,43,Low,Yes,Yes,In Progress,Joined
+ENQ-0321,Foundation (Class 9-10),Website,Jaipur,14.7,2,45,Low,No,No,Not Started,Not Joined
+ENQ-1092,CAT MBA,Walk-in,Jaipur,8.9,6,22,High,No,No,In Progress,Not Joined
+ENQ-0394,CAT MBA,Website,Pune,4.7,4,36,Low,No,No,In Progress,Not Joined
+ENQ-0414,Foundation (Class 9-10),Instagram,Delhi NCR,10.5,3,15,High,Yes,No,In Progress,Joined
+ENQ-0071,JEE Advanced,Walk-in,Mumbai,1.7,1,17,High,Yes,No,Not Started,Joined
+ENQ-1761,NEET UG,Education Fair,Delhi NCR,0.9,2,36,Low,Yes,No,In Progress,Not Joined
+ENQ-0286,NEET UG,Website,Delhi NCR,96.0,3,40,Medium,No,No,Not Started,Not Joined
+ENQ-1098,GATE CS,Google Ads,Pune,10.9,2,28,Medium,Yes,No,In Progress,Joined
+ENQ-0285,UPSC CSE,Website,Lucknow,14.2,4,27,High,No,Yes,Completed,Joined
+ENQ-1306,Foundation (Class 9-10),Website,Pune,9.9,5,40,Medium,No,No,In Progress,Not Joined
+ENQ-1440,Foundation (Class 9-10),Instagram,Delhi NCR,4.0,1,22,High,Yes,No,Requested Scholarship,Not Joined
+ENQ-1177,NEET UG,Walk-in,Delhi NCR,0.3,2,32,Low,No,No,Not Started,Not Joined
+ENQ-0165,UPSC CSE,Walk-in,Pune,2.8,3,1,High,Yes,No,In Progress,Not Joined
+ENQ-0240,JEE Advanced,Instagram,Pune,9.0,2,36,Medium,No,Yes,Not Started,Not Joined
+ENQ-1512,JEE Advanced,Referral,Bengaluru,1.5,3,44,Medium,Yes,No,Not Started,Joined
+ENQ-1321,UPSC CSE,Website,Delhi NCR,2.6,2,18,Low,No,No,,Not Joined
+ENQ-1280,UPSC CSE,Website,Jaipur,6.2,4,34,High,Yes,Yes,Requested Scholarship,Not Joined
+ENQ-1450,JEE Advanced,Walk-in,Mumbai,0.8,0,10,,Yes,Yes,Completed,Not Joined
+ENQ-0378,NEET UG,Instagram,Delhi NCR,10.7,2,34,High,No,Yes,In Progress,Not Joined
+ENQ-0893,NEET UG,Instagram,Mumbai,19.9,5,37,Low,No,No,Not Started,Not Joined
+ENQ-1087,CAT MBA,Website,Jaipur,1.4,0,40,,Yes,No,Not Started,Not Joined
+ENQ-1790,JEE Advanced,Referral,Mumbai,2.4,7,33,Medium,No,Yes,Completed,Joined
+ENQ-0078,CAT MBA,Website,Bengaluru,19.0,2,26,Medium,No,No,In Progress,Joined
+ENQ-0344,UPSC CSE,Google Ads,Kota,11.6,2,17,Medium,No,No,In Progress,Joined
+ENQ-0913,Foundation (Class 9-10),Instagram,Mumbai,24.1,4,37,Medium,No,Yes,In Progress,Not Joined
+ENQ-1888,JEE Advanced,Walk-in,Delhi NCR,25.5,3,13,Medium,No,No,Not Started,Not Joined
+ENQ-1670,GATE CS,Instagram,Lucknow,4.9,3,37,Medium,No,No,Requested Scholarship,Not Joined
+ENQ-0454,JEE Advanced,Referral,Pune,3.4,2,14,Medium,No,No,,Not Joined
+ENQ-1169,GATE CS,Website,Delhi NCR,1.5,4,27,Medium,Yes,Yes,Completed,Joined
+ENQ-0467,CAT MBA,Walk-in,Delhi NCR,35.4,2,11,Medium,Yes,No,In Progress,Joined
+ENQ-0849,JEE Advanced,Referral,Delhi NCR,0.8,2,7,Medium,No,No,In Progress,Not Joined
+ENQ-0535,JEE Advanced,Education Fair,Bengaluru,18.6,4,20,Medium,Yes,No,Requested Scholarship,Joined
+ENQ-1137,NEET UG,Walk-in,Delhi NCR,7.5,2,23,Low,Yes,No,Requested Scholarship,Joined
+ENQ-1037,NEET UG,Instagram,Lucknow,3.7,1,10,Low,No,No,In Progress,Not Joined
+ENQ-0578,UPSC CSE,Walk-in,Delhi NCR,1.2,2,11,High,Yes,Yes,In Progress,Joined
+ENQ-0299,CAT MBA,Website,Bengaluru,4.3,4,45,Medium,No,Yes,In Progress,Not Joined
+ENQ-1889,GATE CS,Education Fair,Lucknow,3.6,2,16,Medium,Yes,Yes,Requested Scholarship,Not Joined
+ENQ-0856,NEET UG,Education Fair,Patna,8.4,4,39,Low,Yes,No,Not Started,Not Joined
+ENQ-1347,NEET UG,Referral,Pune,0.9,2,39,Medium,No,Yes,Requested Scholarship,Joined
+ENQ-1200,CAT MBA,Education Fair,Bengaluru,84.9,5,41,Medium,No,No,Not Started,Not Joined
+ENQ-1792,NEET UG,Google Ads,Pune,4.2,2,23,Medium,Yes,No,Not Started,Not Joined
+ENQ-0396,NEET UG,Education Fair,Mumbai,1.3,2,12,Medium,No,No,Not Started,Not Joined
+ENQ-0221,NEET UG,Google Ads,Delhi NCR,15.6,2,19,Medium,Yes,No,,Not Joined
+ENQ-0892,Foundation (Class 9-10),Education Fair,Kota,4.6,4,30,Low,Yes,No,In Progress,Joined
+ENQ-0421,CAT MBA,Website,Kota,7.7,3,37,Medium,Yes,No,Not Started,Joined
+ENQ-0166,NEET UG,Google Ads,Kota,9.9,2,4,Medium,No,Yes,Requested Scholarship,Joined
+ENQ-0101,Foundation (Class 9-10),Referral,Kota,4.5,3,33,Medium,No,Yes,Not Started,Joined
+ENQ-1891,JEE Advanced,Website,Patna,3.0,5,33,Medium,Yes,Yes,Not Started,Not Joined
+ENQ-0375,JEE Advanced,Google Ads,Bengaluru,7.9,2,21,Medium,Yes,Yes,In Progress,Joined
+ENQ-0750,GATE CS,Website,Delhi NCR,1.7,3,6,Medium,No,No,In Progress,Joined
+ENQ-0764,JEE Advanced,Google Ads,Bengaluru,3.2,3,33,Medium,Yes,Yes,In Progress,Joined
+ENQ-0977,NEET UG,Instagram,Mumbai,7.4,4,33,High,No,No,Not Started,Not Joined
+ENQ-0487,NEET UG,Referral,Jaipur,1.7,3,11,Medium,Yes,Yes,Completed,Joined
+ENQ-1570,UPSC CSE,Google Ads,Lucknow,9.3,1,9,High,Yes,Yes,Not Started,Not Joined
+ENQ-1575,JEE Advanced,Google Ads,Kota,14.5,4,9,Low,No,No,Completed,Not Joined
+ENQ-0276,NEET UG,Website,Delhi NCR,1.8,3,31,High,No,Yes,Completed,Joined
+ENQ-0370,Foundation (Class 9-10),Instagram,Mumbai,2.0,3,30,Medium,Yes,Yes,Completed,Not Joined
+ENQ-1606,NEET UG,Website,Bengaluru,6.6,5,35,High,Yes,Yes,In Progress,Joined
+ENQ-0229,UPSC CSE,Website,Bengaluru,10.0,2,14,Medium,No,Yes,In Progress,Joined
+ENQ-1536,UPSC CSE,Referral,Jaipur,3.0,2,27,High,No,Yes,Not Started,Joined
+ENQ-0185,CAT MBA,Instagram,Lucknow,7.3,0,41,Low,Yes,No,Requested Scholarship,Not Joined
+ENQ-0642,GATE CS,Referral,Delhi NCR,5.2,6,31,High,Yes,Yes,In Progress,Joined
+ENQ-0128,JEE Advanced,Google Ads,Mumbai,3.2,4,35,Low,Yes,No,Requested Scholarship,Joined
+ENQ-1594,NEET UG,Website,Delhi NCR,4.4,4,15,High,No,No,In Progress,Not Joined
+ENQ-1024,UPSC CSE,Instagram,Pune,12.2,2,24,Medium,Yes,No,In Progress,Not Joined
+ENQ-1173,NEET UG,Referral,Lucknow,0.4,4,45,High,Yes,Yes,In Progress,Not Joined
+ENQ-1953,CAT MBA,Education Fair,Mumbai,43.4,5,33,High,Yes,Yes,Completed,Not Joined
+ENQ-1281,NEET UG,Instagram,Patna,3.7,4,28,Medium,Yes,No,Not Started,Not Joined
+ENQ-1582,NEET UG,Referral,Mumbai,1.3,3,28,High,No,Yes,,Joined
+ENQ-1567,JEE Advanced,Walk-in,Pune,2.0,3,45,Low,Yes,No,Completed,Joined
+ENQ-1287,NEET UG,Instagram,Jaipur,17.7,3,21,Medium,Yes,Yes,In Progress,Joined
+ENQ-0037,JEE Advanced,Education Fair,Kota,5.3,4,30,High,Yes,Yes,Completed,Joined
+ENQ-0947,CAT MBA,Google Ads,Bengaluru,41.3,3,19,,Yes,Yes,Not Started,Joined
+ENQ-0151,GATE CS,Instagram,Kota,5.6,5,20,High,No,No,Not Started,Not Joined
+ENQ-0176,JEE Advanced,Instagram,Bengaluru,7.8,2,14,High,Yes,Yes,Completed,Joined
+ENQ-0084,JEE Advanced,Website,Kota,8.1,3,33,Low,Yes,Yes,In Progress,Not Joined
+ENQ-0817,Foundation (Class 9-10),Google Ads,Kota,5.3,7,32,Medium,Yes,No,In Progress,Not Joined
+ENQ-1248,JEE Advanced,Referral,Kota,4.0,1,32,Medium,Yes,No,Not Started,Not Joined
+ENQ-1340,NEET UG,Instagram,Kota,11.2,4,25,,No,No,Not Started,Not Joined
+ENQ-1952,JEE Advanced,Education Fair,Mumbai,33.1,4,13,Medium,No,No,,Not Joined
+ENQ-1807,JEE Advanced,Instagram,Pune,13.4,1,12,Medium,No,No,Not Started,Not Joined
+ENQ-0411,CAT MBA,Referral,Mumbai,0.9,2,35,Low,No,No,Not Started,Not Joined
+ENQ-1838,NEET UG,Website,Bengaluru,7.2,2,43,Medium,No,No,Not Started,Not Joined
+ENQ-0763,JEE Advanced,Website,Patna,1.8,8,16,High,Yes,Yes,In Progress,Joined
+ENQ-0988,JEE Advanced,Instagram,Delhi NCR,8.9,0,3,Low,Yes,Yes,In Progress,Joined
+ENQ-1203,GATE CS,Walk-in,Delhi NCR,0.2,2,41,Low,No,Yes,In Progress,Joined
+ENQ-0326,CAT MBA,Education Fair,Bengaluru,,4,30,Low,No,No,Not Started,Not Joined
+ENQ-1579,Foundation (Class 9-10),Referral,Lucknow,6.1,2,15,Low,No,No,Not Started,Not Joined
+ENQ-0832,UPSC CSE,Google Ads,Kota,11.9,1,9,Medium,No,No,Not Started,Not Joined
+ENQ-1410,CAT MBA,Website,Jaipur,32.7,1,2,Low,No,No,Not Started,Not Joined
+ENQ-0438,UPSC CSE,Instagram,Kota,25.7,3,40,,No,No,Not Started,Not Joined
+ENQ-0245,UPSC CSE,Google Ads,Pune,9.1,1,7,Low,No,No,Not Started,Not Joined
+ENQ-1943,NEET UG,Website,Delhi NCR,4.5,2,2,Medium,No,No,Not Started,Not Joined
+ENQ-1099,GATE CS,Google Ads,Jaipur,29.8,0,6,Low,No,No,In Progress,Not Joined
+ENQ-0634,NEET UG,Instagram,Kota,5.8,2,22,Medium,Yes,No,Requested Scholarship,Not Joined
+ENQ-1972,Foundation (Class 9-10),Website,Delhi NCR,8.1,2,35,Low,No,No,In Progress,Not Joined
+ENQ-0712,CAT MBA,Website,Kota,4.5,7,26,High,Yes,Yes,In Progress,Joined
+ENQ-1265,UPSC CSE,Google Ads,Mumbai,13.9,3,36,Medium,Yes,Yes,In Progress,Not Joined
+ENQ-1052,JEE Advanced,Website,Mumbai,,3,9,Low,No,Yes,Requested Scholarship,Not Joined
+ENQ-1580,GATE CS,Website,Jaipur,8.9,3,24,Medium,Yes,No,In Progress,Not Joined
+ENQ-0725,JEE Advanced,Website,Delhi NCR,8.3,2,27,Medium,No,No,In Progress,Not Joined
+ENQ-1168,UPSC CSE,Website,Jaipur,1.5,0,20,Low,No,No,Completed,Not Joined
+ENQ-0737,JEE Advanced,Website,Pune,3.5,0,5,Low,No,No,Not Started,Not Joined
+ENQ-1988,CAT MBA,Google Ads,Mumbai,1.2,4,12,High,Yes,Yes,Completed,Joined
+ENQ-1067,NEET UG,Google Ads,Pune,1.1,2,24,Medium,No,No,In Progress,Not Joined
+ENQ-0119,NEET UG,Website,Kota,3.2,4,39,High,Yes,Yes,In Progress,Joined
+ENQ-1597,JEE Advanced,Walk-in,Lucknow,1.6,4,43,Medium,Yes,Yes,Requested Scholarship,Joined
+ENQ-1058,JEE Advanced,Website,Bengaluru,,1,8,Low,No,No,Requested Scholarship,Not Joined
+ENQ-0236,GATE CS,Walk-in,Delhi NCR,2.9,6,16,Low,Yes,Yes,Completed,Not Joined
+ENQ-1065,NEET UG,Google Ads,Patna,25.1,3,21,Medium,No,No,Requested Scholarship,Not Joined
+ENQ-1802,UPSC CSE,Website,Bengaluru,11.4,4,17,High,Yes,Yes,Completed,Joined
+ENQ-1502,Foundation (Class 9-10),Instagram,Bengaluru,5.5,3,2,Medium,No,No,Not Started,Not Joined
+ENQ-1707,JEE Advanced,Google Ads,,29.7,0,2,Low,No,No,Not Started,Not Joined
+ENQ-1854,CAT MBA,Google Ads,Kota,20.7,4,25,Medium,No,No,Not Started,Not Joined
+ENQ-1348,NEET UG,Instagram,Jaipur,9.5,3,20,Medium,No,No,Not Started,Not Joined
+ENQ-1722,JEE Advanced,Instagram,Delhi NCR,3.9,0,2,High,Yes,Yes,Requested Scholarship,Not Joined
+ENQ-0222,UPSC CSE,Google Ads,Delhi NCR,15.2,0,19,Low,No,No,Not Started,Not Joined
+ENQ-0349,UPSC CSE,Website,Bengaluru,6.2,6,39,Medium,Yes,No,Requested Scholarship,Not Joined
+ENQ-0040,CAT MBA,Referral,Jaipur,6.7,1,18,Medium,Yes,No,In Progress,Not Joined
+ENQ-1693,NEET UG,Website,Bengaluru,12.4,3,17,Medium,No,No,Not Started,Not Joined
+ENQ-0597,CAT MBA,Website,Mumbai,,3,24,Medium,Yes,Yes,Completed,Joined
+ENQ-0197,UPSC CSE,Website,Delhi NCR,14.2,0,15,High,Yes,Yes,Requested Scholarship,Not Joined
+ENQ-1242,NEET UG,Instagram,Kota,96.0,2,21,Low,No,No,Requested Scholarship,Not Joined
+ENQ-1780,NEET UG,Education Fair,Delhi NCR,7.0,3,42,Medium,No,No,Completed,Joined
+ENQ-0919,NEET UG,Website,Patna,11.1,4,11,Medium,Yes,Yes,Not Started,Not Joined
+ENQ-1302,UPSC CSE,Google Ads,Bengaluru,1.7,3,22,Medium,Yes,No,,Not Joined
+ENQ-0295,GATE CS,Google Ads,Jaipur,20.8,4,34,Low,Yes,No,Not Started,Not Joined
+ENQ-0600,UPSC CSE,Education Fair,Mumbai,12.9,7,42,Medium,No,Yes,Completed,Joined
+ENQ-1862,Foundation (Class 9-10),Website,Delhi NCR,11.1,0,28,Low,No,No,Not Started,Not Joined
+ENQ-0004,CAT MBA,Instagram,Kota,9.1,4,25,Low,No,Yes,In Progress,Not Joined
+ENQ-1031,UPSC CSE,Referral,Delhi NCR,2.9,1,5,Low,No,No,Not Started,Not Joined
+ENQ-0848,CAT MBA,Website,Pune,1.4,3,30,Medium,Yes,Yes,In Progress,Joined
+ENQ-1165,JEE Advanced,Instagram,Pune,8.6,5,41,High,Yes,Yes,In Progress,Joined
+ENQ-0676,NEET UG,Instagram,Delhi NCR,7.0,6,35,Low,No,Yes,In Progress,Not Joined
+ENQ-0778,JEE Advanced,Instagram,Delhi NCR,2.0,4,6,Medium,No,Yes,Completed,Not Joined
+ENQ-1322,NEET UG,Google Ads,Pune,6.2,0,40,Low,Yes,No,Requested Scholarship,Not Joined
+ENQ-1682,GATE CS,Website,Mumbai,1.8,2,16,Medium,No,Yes,Completed,Not Joined
+ENQ-1578,GATE CS,Google Ads,Pune,7.1,3,32,Low,No,No,Not Started,Not Joined
+ENQ-1777,CAT MBA,Referral,Pune,5.3,0,18,Medium,No,No,Not Started,Not Joined
+ENQ-1513,UPSC CSE,Education Fair,Mumbai,11.6,5,7,Low,No,No,Not Started,Not Joined
+ENQ-0162,Foundation (Class 9-10),Google Ads,Kota,11.5,5,21,Medium,Yes,No,Not Started,Joined
+ENQ-0238,GATE CS,Google Ads,Lucknow,0.9,4,22,Medium,No,No,Not Started,Not Joined
+ENQ-0950,NEET UG,Walk-in,Pune,1.6,5,8,High,Yes,Yes,Completed,Joined
+ENQ-0831,UPSC CSE,Website,Bengaluru,5.5,7,14,Medium,Yes,Yes,Not Started,Not Joined
+ENQ-0233,Foundation (Class 9-10),Website,Jaipur,5.8,3,20,High,Yes,Yes,Completed,Joined
+ENQ-0903,JEE Advanced,Website,Delhi NCR,2.8,2,11,,No,Yes,,Not Joined
+ENQ-0031,CAT MBA,Website,Bengaluru,1.3,3,37,Medium,Yes,No,Not Started,Not Joined
+ENQ-0738,NEET UG,Instagram,Delhi NCR,15.6,2,36,Medium,Yes,No,Completed,Joined
+ENQ-0178,Foundation (Class 9-10),Walk-in,Patna,1.1,1,1,Medium,No,Yes,Requested Scholarship,Joined
+ENQ-0170,Foundation (Class 9-10),Instagram,,5.6,5,5,Medium,Yes,No,Completed,Joined
+ENQ-1187,NEET UG,Referral,Delhi NCR,1.7,5,44,Medium,No,No,In Progress,Not Joined
+ENQ-0800,CAT MBA,Referral,Jaipur,0.9,2,42,,Yes,Yes,Not Started,Not Joined
+ENQ-1427,JEE Advanced,Website,Patna,29.2,4,11,High,Yes,No,Not Started,Joined
+ENQ-1072,UPSC CSE,Education Fair,Kota,1.8,1,19,Low,No,No,Not Started,Not Joined
+ENQ-0213,JEE Advanced,Walk-in,Mumbai,11.4,4,31,Medium,Yes,No,Requested Scholarship,Not Joined
+ENQ-0997,UPSC CSE,Instagram,Delhi NCR,5.3,1,8,Medium,No,No,Not Started,Joined
+ENQ-1719,CAT MBA,Education Fair,Delhi NCR,5.1,4,14,Medium,No,Yes,Not Started,Joined
+ENQ-0057,NEET UG,Education Fair,Kota,2.4,1,5,Low,No,No,Requested Scholarship,Not Joined
+ENQ-1021,Foundation (Class 9-10),Google Ads,Lucknow,7.7,1,7,High,No,No,Not Started,Not Joined
+ENQ-1215,NEET UG,Website,Mumbai,6.6,0,9,High,No,No,Not Started,Not Joined
+ENQ-0553,JEE Advanced,Instagram,Delhi NCR,46.0,1,12,High,Yes,Yes,Requested Scholarship,Not Joined
+ENQ-1855,GATE CS,Instagram,Delhi NCR,6.1,3,32,Low,No,No,Not Started,Not Joined
+ENQ-1468,JEE Advanced,Google Ads,Delhi NCR,9.6,2,14,Low,No,No,In Progress,Not Joined
+ENQ-1728,GATE CS,Website,Kota,0.7,4,15,Medium,Yes,Yes,In Progress,Joined
+ENQ-1414,Foundation (Class 9-10),Website,Delhi NCR,2.8,2,35,Medium,No,Yes,Not Started,Joined
+ENQ-0406,GATE CS,Website,Bengaluru,3.9,6,14,High,Yes,No,In Progress,Joined
+ENQ-0621,CAT MBA,Walk-in,Kota,2.7,4,30,High,Yes,Yes,Not Started,Joined
+ENQ-1253,JEE Advanced,Google Ads,Kota,5.7,3,20,High,Yes,No,In Progress,Joined
+ENQ-0242,GATE CS,Website,Jaipur,1.8,3,15,Low,No,Yes,In Progress,Joined
+ENQ-1811,JEE Advanced,Instagram,Bengaluru,11.5,2,24,Low,No,No,Requested Scholarship,Not Joined
+ENQ-1175,UPSC CSE,Referral,Delhi NCR,4.0,0,8,Medium,No,Yes,Completed,Joined
+ENQ-1816,UPSC CSE,Google Ads,Jaipur,7.8,3,44,,No,No,In Progress,Joined
+ENQ-0201,CAT MBA,Website,Kota,4.9,3,32,Medium,No,No,Not Started,Not Joined
+ENQ-1701,Foundation (Class 9-10),Walk-in,Jaipur,2.0,2,7,Medium,No,Yes,Not Started,Joined
+ENQ-1866,GATE CS,Google Ads,Kota,1.3,1,25,Medium,Yes,Yes,Not Started,Joined
+ENQ-1127,UPSC CSE,Instagram,Mumbai,2.5,2,20,Low,No,Yes,Completed,Not Joined
+ENQ-1916,JEE Advanced,Google Ads,Bengaluru,2.9,8,38,High,Yes,Yes,Requested Scholarship,Joined
+ENQ-0772,UPSC CSE,Referral,Mumbai,,6,12,High,Yes,Yes,In Progress,Joined
+ENQ-1271,Foundation (Class 9-10),Education Fair,Patna,2.3,1,4,High,Yes,Yes,Completed,Joined
+ENQ-1134,CAT MBA,Website,Mumbai,1.5,4,20,Medium,No,No,Not Started,Joined
+ENQ-1613,CAT MBA,Instagram,Kota,12.5,2,1,Medium,No,No,Not Started,Not Joined
+ENQ-0098,JEE Advanced,Instagram,Pune,3.9,5,32,Medium,Yes,No,In Progress,Not Joined
+ENQ-0528,Foundation (Class 9-10),Walk-in,Pune,12.2,2,26,Low,Yes,No,Completed,Not Joined
+ENQ-0539,JEE Advanced,Website,Delhi NCR,0.8,2,20,Medium,Yes,No,Completed,Not Joined
+ENQ-1602,JEE Advanced,Website,Delhi NCR,1.0,4,6,High,Yes,Yes,Completed,Joined
+ENQ-1063,NEET UG,Website,Kota,2.7,1,12,Medium,No,No,Not Started,Not Joined
+ENQ-1550,NEET UG,Walk-in,Mumbai,1.7,2,14,Low,Yes,Yes,Requested Scholarship,Joined
+ENQ-1501,CAT MBA,Google Ads,Delhi NCR,5.6,1,4,Medium,Yes,Yes,Requested Scholarship,Joined
+ENQ-0616,CAT MBA,Instagram,Kota,4.5,2,38,Low,No,No,Not Started,Not Joined
+ENQ-0614,Foundation (Class 9-10),Referral,Mumbai,3.9,2,18,Low,No,Yes,Completed,Joined
+ENQ-1586,Foundation (Class 9-10),Referral,Patna,32.9,3,35,Medium,No,No,In Progress,Not Joined
+ENQ-1698,GATE CS,Website,Lucknow,25.4,6,24,High,No,No,In Progress,Not Joined
+ENQ-0181,Foundation (Class 9-10),Referral,Pune,2.4,1,31,Low,Yes,No,In Progress,Not Joined
+ENQ-0509,UPSC CSE,Instagram,Jaipur,3.6,3,25,Medium,Yes,No,In Progress,Not Joined
+ENQ-0625,Foundation (Class 9-10),Instagram,Delhi NCR,6.9,2,21,Low,No,No,Requested Scholarship,Not Joined
+ENQ-1359,CAT MBA,Referral,Mumbai,12.5,1,29,Medium,Yes,No,In Progress,Not Joined
+ENQ-1966,JEE Advanced,Website,Kota,13.8,3,20,High,Yes,Yes,Completed,Joined
+ENQ-1336,GATE CS,Google Ads,Jaipur,15.9,5,26,High,No,Yes,In Progress,Joined
+ENQ-0130,UPSC CSE,Website,Lucknow,2.2,0,43,Low,No,No,Not Started,Not Joined
+ENQ-0434,GATE CS,Google Ads,Mumbai,7.7,5,32,High,Yes,Yes,In Progress,Not Joined
+ENQ-1772,CAT MBA,Education Fair,Lucknow,27.5,3,17,Low,Yes,Yes,Requested Scholarship,Joined
+ENQ-1532,JEE Advanced,Website,Lucknow,1.9,1,3,Low,No,No,In Progress,Not Joined
+ENQ-0460,UPSC CSE,Instagram,Jaipur,8.1,2,14,Medium,Yes,Yes,In Progress,Joined
+ENQ-1373,NEET UG,Walk-in,Delhi NCR,1.8,1,20,Medium,Yes,Yes,Requested Scholarship,Joined
+ENQ-0021,CAT MBA,Instagram,Kota,12.1,4,44,High,No,No,In Progress,Not Joined
+ENQ-1782,GATE CS,Walk-in,Patna,2.4,5,41,Medium,No,No,Not Started,Not Joined
+ENQ-1794,CAT MBA,Website,,0.9,2,18,Medium,Yes,Yes,Completed,Joined
+ENQ-1643,NEET UG,Referral,Jaipur,1.2,2,7,Medium,No,Yes,Completed,Joined
+ENQ-1485,UPSC CSE,Referral,Lucknow,1.3,1,39,Medium,No,No,Not Started,Joined
+ENQ-1185,JEE Advanced,Website,Delhi NCR,9.0,3,28,Low,No,No,In Progress,Joined
+ENQ-0946,NEET UG,Google Ads,Jaipur,6.3,4,25,High,Yes,Yes,Completed,Joined
+ENQ-0144,UPSC CSE,Referral,Mumbai,8.7,6,17,High,Yes,No,Completed,Not Joined
+ENQ-0910,NEET UG,Instagram,Kota,20.6,4,43,Medium,No,No,Not Started,Not Joined
+ENQ-1839,CAT MBA,Referral,Mumbai,5.4,5,28,High,Yes,Yes,In Progress,Joined
+ENQ-1388,NEET UG,Education Fair,Delhi NCR,6.4,0,2,Low,No,Yes,Completed,Not Joined
+ENQ-0030,CAT MBA,Instagram,Lucknow,2.1,3,32,Low,No,No,Not Started,Not Joined
+ENQ-1166,GATE CS,Referral,Jaipur,0.7,4,22,Medium,No,Yes,Not Started,Not Joined
+ENQ-0305,GATE CS,Google Ads,Delhi NCR,5.7,1,6,High,No,No,Not Started,Joined
+ENQ-0409,JEE Advanced,Google Ads,Lucknow,1.9,4,12,Medium,No,No,Not Started,Joined
+ENQ-1467,NEET UG,Instagram,Jaipur,2.9,4,21,Low,Yes,No,Not Started,Not Joined
+ENQ-0261,JEE Advanced,Referral,Patna,3.9,4,40,High,Yes,Yes,Requested Scholarship,Joined
+ENQ-0677,Foundation (Class 9-10),Instagram,,7.6,5,34,Medium,Yes,No,In Progress,Not Joined
+ENQ-1069,JEE Advanced,Referral,Kota,2.3,5,29,Medium,No,No,Not Started,Not Joined
+ENQ-1999,GATE CS,Google Ads,Lucknow,8.9,2,20,Low,Yes,No,Requested Scholarship,Not Joined
+ENQ-1848,CAT MBA,Referral,Kota,5.1,2,9,Medium,No,No,Not Started,Not Joined
+ENQ-1142,GATE CS,Website,Bengaluru,3.2,5,43,Medium,No,No,Not Started,Not Joined
+ENQ-0679,JEE Advanced,Referral,Delhi NCR,2.8,2,17,Low,No,No,In Progress,Not Joined
+ENQ-0468,Foundation (Class 9-10),Instagram,Pune,11.4,3,39,Medium,No,No,Not Started,Not Joined
+ENQ-0604,CAT MBA,Referral,Pune,2.4,5,33,Medium,Yes,No,Not Started,Joined
+ENQ-0141,UPSC CSE,Walk-in,Mumbai,4.6,2,22,Medium,No,No,Not Started,Not Joined

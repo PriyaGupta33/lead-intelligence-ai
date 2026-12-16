@@ -1,0 +1,679 @@
+{
+  "best_model_name": "Random Forest",
+  "best_threshold": 0.34,
+  "random_seed": 42,
+  "cv_folds": 5,
+  "train_size": 1600,
+  "test_size": 400,
+  "class_imbalance": {
+    "positive_class": "Joined",
+    "positive_count": 625,
+    "negative_count": 975,
+    "positive_rate": 0.3906,
+    "imbalance_ratio_neg_to_pos": 1.56
+  },
+  "selection_criteria": "Weighted CV OOF score: 0.35*PR-AUC + 0.30*ROC-AUC + 0.25*F1 + 0.10*(1-Brier), prioritizing ranking quality under class imbalance, lead conversion recall/precision balance, and probability calibration for 0-100 lead scoring.",
+  "score_tiers": {
+    "High": ">= 65",
+    "Medium": "35 - 64",
+    "Low": "< 35"
+  },
+  "business_cost_assumptions": {
+    "api_cost_per_100_requests_usd": 0.0,
+    "false_positive_cost_usd": 4.0,
+    "false_negative_cost_usd": 100.0,
+    "note": "Local ML inference uses $0 paid APIs; hosting & electricity excluded."
+  },
+  "features": {
+    "numeric": [
+      "response_time_hours",
+      "follow_ups",
+      "enquiry_age_days"
+    ],
+    "categorical": [
+      "course",
+      "source",
+      "location",
+      "student_interest_level",
+      "counselling_attended",
+      "demo_class_attended",
+      "fee_discussion_status"
+    ],
+    "all": [
+      "response_time_hours",
+      "follow_ups",
+      "enquiry_age_days",
+      "course",
+      "source",
+      "location",
+      "student_interest_level",
+      "counselling_attended",
+      "demo_class_attended",
+      "fee_discussion_status"
+    ]
+  },
+  "category_catalog": {
+    "course": [
+      "CAT MBA",
+      "Foundation (Class 9-10)",
+      "GATE CS",
+      "JEE Advanced",
+      "NEET UG",
+      "UPSC CSE"
+    ],
+    "source": [
+      "Education Fair",
+      "Google Ads",
+      "Instagram",
+      "Referral",
+      "Walk-in",
+      "Website"
+    ],
+    "location": [
+      "Bengaluru",
+      "Delhi NCR",
+      "Jaipur",
+      "Kota",
+      "Lucknow",
+      "Mumbai",
+      "Patna",
+      "Pune"
+    ],
+    "student_interest_level": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "counselling_attended": [
+      "No",
+      "Yes"
+    ],
+    "demo_class_attended": [
+      "No",
+      "Yes"
+    ],
+    "fee_discussion_status": [
+      "Completed",
+      "In Progress",
+      "Not Started",
+      "Requested Scholarship"
+    ]
+  },
+  "numeric_medians": {
+    "response_time_hours": 4.7,
+    "follow_ups": 3.0,
+    "enquiry_age_days": 24.0
+  },
+  "cv_results": {
+    "Logistic Regression": {
+      "tuned_threshold": 0.4,
+      "cv_metrics_tuned": {
+        "accuracy": 0.7512,
+        "precision": 0.6605,
+        "recall": 0.7472,
+        "f1": 0.7012,
+        "roc_auc": 0.8141,
+        "pr_auc": 0.7425,
+        "brier_score": 0.1681
+      },
+      "cv_metrics_at_0_50": {
+        "accuracy": 0.755,
+        "precision": 0.7062,
+        "recall": 0.6384,
+        "f1": 0.6706,
+        "roc_auc": 0.8141,
+        "pr_auc": 0.7425,
+        "brier_score": 0.1681
+      },
+      "selection_score": 0.7626
+    },
+    "Decision Tree": {
+      "tuned_threshold": 0.38,
+      "cv_metrics_tuned": {
+        "accuracy": 0.7331,
+        "precision": 0.6371,
+        "recall": 0.736,
+        "f1": 0.683,
+        "roc_auc": 0.7904,
+        "pr_auc": 0.702,
+        "brier_score": 0.179
+      },
+      "cv_metrics_at_0_50": {
+        "accuracy": 0.7456,
+        "precision": 0.6854,
+        "recall": 0.6448,
+        "f1": 0.6645,
+        "roc_auc": 0.7904,
+        "pr_auc": 0.702,
+        "brier_score": 0.179
+      },
+      "selection_score": 0.7357
+    },
+    "Random Forest": {
+      "tuned_threshold": 0.34,
+      "cv_metrics_tuned": {
+        "accuracy": 0.7431,
+        "precision": 0.6318,
+        "recall": 0.8208,
+        "f1": 0.714,
+        "roc_auc": 0.823,
+        "pr_auc": 0.7482,
+        "brier_score": 0.1657
+      },
+      "cv_metrics_at_0_50": {
+        "accuracy": 0.7581,
+        "precision": 0.7449,
+        "recall": 0.5792,
+        "f1": 0.6517,
+        "roc_auc": 0.823,
+        "pr_auc": 0.7482,
+        "brier_score": 0.1657
+      },
+      "selection_score": 0.7707
+    },
+    "Gradient Boosting": {
+      "tuned_threshold": 0.37,
+      "cv_metrics_tuned": {
+        "accuracy": 0.7525,
+        "precision": 0.6629,
+        "recall": 0.7456,
+        "f1": 0.7018,
+        "roc_auc": 0.8136,
+        "pr_auc": 0.7322,
+        "brier_score": 0.1692
+      },
+      "cv_metrics_at_0_50": {
+        "accuracy": 0.7538,
+        "precision": 0.7135,
+        "recall": 0.6176,
+        "f1": 0.6621,
+        "roc_auc": 0.8136,
+        "pr_auc": 0.7322,
+        "brier_score": 0.1692
+      },
+      "selection_score": 0.7589
+    }
+  },
+  "explainability_background": [
+    {
+      "response_time_hours": 1.0,
+      "follow_ups": 3,
+      "enquiry_age_days": 3,
+      "course": "GATE CS",
+      "source": "Website",
+      "location": "Jaipur",
+      "student_interest_level": "Medium",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "In Progress"
+    },
+    {
+      "response_time_hours": 4.3,
+      "follow_ups": 4,
+      "enquiry_age_days": 26,
+      "course": "JEE Advanced",
+      "source": "Walk-in",
+      "location": "Bengaluru",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 5.2,
+      "follow_ups": 6,
+      "enquiry_age_days": 31,
+      "course": "NEET UG",
+      "source": "Google Ads",
+      "location": "Pune",
+      "student_interest_level": "Low",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 11.4,
+      "follow_ups": 2,
+      "enquiry_age_days": 17,
+      "course": "UPSC CSE",
+      "source": "Walk-in",
+      "location": "Jaipur",
+      "student_interest_level": "High",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 2.9,
+      "follow_ups": 4,
+      "enquiry_age_days": 16,
+      "course": "GATE CS",
+      "source": "Website",
+      "location": "Mumbai",
+      "student_interest_level": "Low",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 2.9,
+      "follow_ups": 1,
+      "enquiry_age_days": 35,
+      "course": "JEE Advanced",
+      "source": "Instagram",
+      "location": "Pune",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": null
+    },
+    {
+      "response_time_hours": 5.2,
+      "follow_ups": 4,
+      "enquiry_age_days": 41,
+      "course": "CAT MBA",
+      "source": "Website",
+      "location": "Bengaluru",
+      "student_interest_level": "Low",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 15.7,
+      "follow_ups": 7,
+      "enquiry_age_days": 35,
+      "course": "GATE CS",
+      "source": "Instagram",
+      "location": "Delhi NCR",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 1.0,
+      "follow_ups": 3,
+      "enquiry_age_days": 42,
+      "course": "CAT MBA",
+      "source": "Referral",
+      "location": "Delhi NCR",
+      "student_interest_level": "High",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 1.4,
+      "follow_ups": 1,
+      "enquiry_age_days": 2,
+      "course": "JEE Advanced",
+      "source": "Instagram",
+      "location": "Kota",
+      "student_interest_level": "Medium",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 5.3,
+      "follow_ups": 5,
+      "enquiry_age_days": 30,
+      "course": "JEE Advanced",
+      "source": "Website",
+      "location": "Mumbai",
+      "student_interest_level": "Low",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 26.5,
+      "follow_ups": 2,
+      "enquiry_age_days": 10,
+      "course": "UPSC CSE",
+      "source": "Website",
+      "location": "Delhi NCR",
+      "student_interest_level": "Medium",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Completed"
+    },
+    {
+      "response_time_hours": 5.0,
+      "follow_ups": 3,
+      "enquiry_age_days": 36,
+      "course": "NEET UG",
+      "source": "Instagram",
+      "location": "Delhi NCR",
+      "student_interest_level": "High",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Completed"
+    },
+    {
+      "response_time_hours": 4.7,
+      "follow_ups": 5,
+      "enquiry_age_days": 9,
+      "course": "CAT MBA",
+      "source": "Google Ads",
+      "location": null,
+      "student_interest_level": "High",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Completed"
+    },
+    {
+      "response_time_hours": 2.0,
+      "follow_ups": 0,
+      "enquiry_age_days": 20,
+      "course": "NEET UG",
+      "source": "Google Ads",
+      "location": "Kota",
+      "student_interest_level": "Low",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Completed"
+    },
+    {
+      "response_time_hours": 47.6,
+      "follow_ups": 0,
+      "enquiry_age_days": 5,
+      "course": "NEET UG",
+      "source": "Google Ads",
+      "location": "Kota",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 35.3,
+      "follow_ups": 4,
+      "enquiry_age_days": 24,
+      "course": "CAT MBA",
+      "source": "Education Fair",
+      "location": "Mumbai",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "In Progress"
+    },
+    {
+      "response_time_hours": 1.3,
+      "follow_ups": 4,
+      "enquiry_age_days": 42,
+      "course": "NEET UG",
+      "source": "Google Ads",
+      "location": "Delhi NCR",
+      "student_interest_level": "High",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Completed"
+    },
+    {
+      "response_time_hours": 0.5,
+      "follow_ups": 4,
+      "enquiry_age_days": 9,
+      "course": "UPSC CSE",
+      "source": "Google Ads",
+      "location": "Kota",
+      "student_interest_level": "Low",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 5.4,
+      "follow_ups": 3,
+      "enquiry_age_days": 7,
+      "course": "JEE Advanced",
+      "source": "Website",
+      "location": "Kota",
+      "student_interest_level": null,
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 3.8,
+      "follow_ups": 2,
+      "enquiry_age_days": 3,
+      "course": "CAT MBA",
+      "source": "Instagram",
+      "location": "Kota",
+      "student_interest_level": "Low",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 18.1,
+      "follow_ups": 3,
+      "enquiry_age_days": 41,
+      "course": "JEE Advanced",
+      "source": "Google Ads",
+      "location": "Mumbai",
+      "student_interest_level": "Low",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 8.4,
+      "follow_ups": 1,
+      "enquiry_age_days": 5,
+      "course": "GATE CS",
+      "source": "Website",
+      "location": "Kota",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "In Progress"
+    },
+    {
+      "response_time_hours": 1.6,
+      "follow_ups": 1,
+      "enquiry_age_days": 22,
+      "course": "NEET UG",
+      "source": "Website",
+      "location": "Jaipur",
+      "student_interest_level": "High",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 4.3,
+      "follow_ups": 0,
+      "enquiry_age_days": 28,
+      "course": "GATE CS",
+      "source": "Google Ads",
+      "location": null,
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 4.0,
+      "follow_ups": 2,
+      "enquiry_age_days": 16,
+      "course": "NEET UG",
+      "source": "Referral",
+      "location": "Jaipur",
+      "student_interest_level": "Medium",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "In Progress"
+    },
+    {
+      "response_time_hours": 1.9,
+      "follow_ups": 4,
+      "enquiry_age_days": 8,
+      "course": "NEET UG",
+      "source": "Google Ads",
+      "location": "Jaipur",
+      "student_interest_level": "High",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Requested Scholarship"
+    },
+    {
+      "response_time_hours": 2.3,
+      "follow_ups": 1,
+      "enquiry_age_days": 43,
+      "course": "JEE Advanced",
+      "source": "Referral",
+      "location": "Patna",
+      "student_interest_level": "High",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Requested Scholarship"
+    },
+    {
+      "response_time_hours": 13.8,
+      "follow_ups": 3,
+      "enquiry_age_days": 39,
+      "course": "UPSC CSE",
+      "source": "Instagram",
+      "location": "Bengaluru",
+      "student_interest_level": "Low",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "No",
+      "fee_discussion_status": null
+    },
+    {
+      "response_time_hours": 3.2,
+      "follow_ups": 2,
+      "enquiry_age_days": 27,
+      "course": "UPSC CSE",
+      "source": "Website",
+      "location": "Delhi NCR",
+      "student_interest_level": "Medium",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "In Progress"
+    },
+    {
+      "response_time_hours": 11.9,
+      "follow_ups": 2,
+      "enquiry_age_days": 36,
+      "course": "NEET UG",
+      "source": "Website",
+      "location": "Pune",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "In Progress"
+    },
+    {
+      "response_time_hours": 4.7,
+      "follow_ups": 2,
+      "enquiry_age_days": 24,
+      "course": "JEE Advanced",
+      "source": "Website",
+      "location": "Mumbai",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 14.4,
+      "follow_ups": 6,
+      "enquiry_age_days": 36,
+      "course": "GATE CS",
+      "source": "Website",
+      "location": "Pune",
+      "student_interest_level": "High",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 3.2,
+      "follow_ups": 5,
+      "enquiry_age_days": 27,
+      "course": "Foundation (Class 9-10)",
+      "source": "Website",
+      "location": "Kota",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "In Progress"
+    },
+    {
+      "response_time_hours": 1.3,
+      "follow_ups": 3,
+      "enquiry_age_days": 23,
+      "course": "Foundation (Class 9-10)",
+      "source": "Walk-in",
+      "location": "Jaipur",
+      "student_interest_level": "High",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Completed"
+    },
+    {
+      "response_time_hours": 2.2,
+      "follow_ups": 2,
+      "enquiry_age_days": 36,
+      "course": "NEET UG",
+      "source": "Referral",
+      "location": "Pune",
+      "student_interest_level": "High",
+      "counselling_attended": "Yes",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Completed"
+    },
+    {
+      "response_time_hours": 4.6,
+      "follow_ups": 2,
+      "enquiry_age_days": 9,
+      "course": "UPSC CSE",
+      "source": "Website",
+      "location": "Pune",
+      "student_interest_level": "High",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "In Progress"
+    },
+    {
+      "response_time_hours": 9.2,
+      "follow_ups": 1,
+      "enquiry_age_days": 42,
+      "course": "NEET UG",
+      "source": "Google Ads",
+      "location": "Kota",
+      "student_interest_level": "Low",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "Completed"
+    },
+    {
+      "response_time_hours": 50.8,
+      "follow_ups": 1,
+      "enquiry_age_days": 24,
+      "course": "UPSC CSE",
+      "source": "Education Fair",
+      "location": "Mumbai",
+      "student_interest_level": "Medium",
+      "counselling_attended": "No",
+      "demo_class_attended": "No",
+      "fee_discussion_status": "Not Started"
+    },
+    {
+      "response_time_hours": 7.2,
+      "follow_ups": 2,
+      "enquiry_age_days": 27,
+      "course": "NEET UG",
+      "source": "Education Fair",
+      "location": "Delhi NCR",
+      "student_interest_level": "Low",
+      "counselling_attended": "No",
+      "demo_class_attended": "Yes",
+      "fee_discussion_status": "In Progress"
+    }
+  ]
+}
